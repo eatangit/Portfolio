@@ -88,6 +88,19 @@ form button {
   margin: 0;
 }
 
+.projects h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.projects h2 a:hover {
+  text-decoration: underline;
+}
+
+.projects a:has(img) {
+  display: block;
+}
+
 h1 {
   font-size: 400%;
 }

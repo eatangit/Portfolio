@@ -1,81 +1,58 @@
 [
   {
+    "title": "Income and Mobility During Hurricanes",
+    "year": "2026",
+    "image": "images/hurricane_mobility_ss.jpg",
+    "url": "https://github.com/tobyzhan/hurricane-income-mobility",
+    "description": "A research study, written up as a paper, on whether higher-income counties respond more when a hurricane hits. Combined Meta daily mobility data with FEMA disaster declarations, National Weather Service warnings and Census income data for 424 county-events across seven U.S. hurricanes (2020–2021). Within the same storm and state, higher-income counties cut movement 3.0 percentage points more on landfall day, and the result held up across robustness checks. DSC 190 project with Toby Zhang."
+  },
+  {
+    "title": "Two Climate Futures: Mapping the Warming Gap by 2100",
+    "year": "2026",
+    "image": "images/climate_futures_ss.jpg",
+    "url": "https://rayay123.github.io/DSC-106-Final-Project/",
+    "description": "An interactive scrollytelling site built with D3 that compares a low-emissions and a high-emissions future using NASA GISS CMIP6 temperature projections. Readers explore a map of the warming gap by 2100 and a linked chart of how each scenario diverges over time. DSC 106 final project with Don Le and Raynard Taneka."
+  },
+  {
+    "title": "Forest Loss and Land Heat in the Amazon",
+    "year": "2026",
+    "image": "images/amazon_ss.jpg",
+    "url": "https://silasjude.github.io/dsc106_project3/",
+    "description": "An interactive D3 visualization of 22 dry seasons (2001–2022) of NASA MODIS satellite data over the southern Amazon. Readers switch between vegetation greenness and land surface temperature, step through the years, and zoom in on deforestation hotspots. Cleared land warmed about 4 °C more than nearby stable forest. DSC 106 project with Silas Jude, McAllister Blair and Rami Abukhater."
+  },
+  {
     "title": "Bikewatching",
     "year": "2026",
     "image": "images/bikewatching_ss.png",
     "url": "https://eatangit.github.io/bikewatching/",
-    "description": "DSC 106 Lab 7: an interactive map of Boston-area bike traffic built with Mapbox GL JS and D3. Shows Boston and Cambridge bike lanes and Bluebikes stations sized by trip volume and colored by the balance of departures and arrivals, with a time-of-day slider that filters over 260,000 trips from March 2024."
+    "description": "An interactive map of Boston-area bike traffic built with Mapbox GL JS and D3. Shows Boston and Cambridge bike lanes and Bluebikes stations sized by trip volume and colored by the balance of departures and arrivals, with a time-of-day slider that filters over 260,000 trips from March 2024. DSC 106 lab."
   },
   {
     "title": "Are Countries Getting Worse on Emissions as They Urbanize?",
     "year": "2026",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "DSC 106 Project 2: a website that explores a climate-change dataset and presents visualizations arguing both for and against the proposition that countries get worse on emissions as they urbanize."
+    "image": "images/emissions_urbanization_ss.jpg",
+    "url": "https://eatangit.github.io/emissions-urbanization/",
+    "description": "A website that explores World Bank climate-change indicators and presents visualizations arguing both for and against the proposition that countries get worse on emissions as they urbanize, scoring each design choice from deceptive to earnest. DSC 106 project with McAllister Blair, Silas Jude and Rami Abukhater."
   },
   {
     "title": "NBA Win Prediction",
     "year": "2026",
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "DSC 148 final project: built win-prediction models from historical NBA player box scores, filtering out garbage-time minutes, comparing logistic regression baselines against XGBoost, and using SHAP analysis, ablation studies, and case studies to identify which stats actually drive wins."
+    "url": "https://github.com/eatangit/nba-win-prediction",
+    "description": "Built win-prediction models from historical NBA player box scores, filtering out garbage-time minutes, comparing logistic regression baselines against XGBoost, and using SHAP analysis, ablation studies, and case studies to identify which stats actually drive wins. DSC 148 final project with Shaun Israni."
   },
   {
     "title": "CA Trout Fishing Optimizer",
     "year": "2026",
     "image": "https://vis-society.github.io/labs/2/images/empty.svg",
+    "url": "https://github.com/eatangit/trout-fishing-optimizer",
     "description": "Built an end-to-end ETL pipeline in Python that scrapes California CDFW trout stocking data, ingests weather and barometric pressure from REST APIs, loading processed data into PostgreSQL on a daily schedule using AWS Lambda with processed data archived to S3. Developed a weighted scoring model which factors stocking recency, water temperature, pressure trends, and cloud coverage to rank optimal fishing locations by day, visualized through an interactive dashboard with maps, rankings, and historical trend visualizations."
   },
   {
     "title": "Dive into League of Legends",
     "year": "2026",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "DSC 80 project with Sreekar Vemula: analyzed 2022 professional League of Legends match data from Oracle's Elixir to ask whether a player's stats at 10 minutes predict a win. Covered data cleaning, EDA, missingness analysis, and hypothesis testing; a tuned Random Forest reached 60.99% test accuracy versus a 58.82% logistic regression baseline."
-  },
-  {
-    "title": "Dignissimos amet culpa harum.",
-    "year": "2025",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Consequuntur saepe eaque perspiciatis, debitis expedita laborum, exercitationem corporis sit praesentium voluptatibus ut. Deserunt exercitationem dolores reprehenderit vel facilis. Sed laboriosam dolores at dicta aut repellat earum quia tempore dolore?"
-  },
-  {
-    "title": "Obcaecati quia officia ipsum!",
-    "year": "2024",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Tempora saepe explicabo eligendi eum id neque dicta dignissimos officiis, similique vero sit laboriosam esse harum quaerat iusto facere maiores ab corporis laudantium porro quam exercitationem! Quia distinctio ipsam natus!"
-  },
-  {
-    "title": "Quis expedita ad iusto.",
-    "year": "2024",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Aliquam earum animi rem a, tempora voluptas culpa iste, eveniet facilis nemo nulla dignissimos perferendis consequatur quis cumque placeat voluptates minima reiciendis voluptatem voluptate. Libero quam autem ratione quaerat eius!"
-  },
-  {
-    "title": "Maxime nesciunt sed eaque!",
-    "year": "2023",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Veritatis earum et dolorem non possimus sint nisi ducimus, excepturi natus, sit repudiandae eveniet sapiente eius quasi repellendus consequuntur culpa aliquid? Similique, soluta sed culpa delectus nemo iste eum placeat!"
-  },
-  {
-    "title": "Iusto molestiae voluptas exercitationem.",
-    "year": "2023",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Deleniti vel quis, enim omnis ratione illum a, mollitia voluptatibus veritatis assumenda quidem aspernatur. Eveniet, natus maiores odio possimus quidem repudiandae corporis sunt sed vitae beatae facere dolorum explicabo. Quis!"
-  },
-  {
-    "title": "Ex ab alias voluptates.",
-    "year": "2022",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Dolorem repellendus distinctio maiores itaque minus provident temporibus quam esse nulla quisquam dolore quidem sint, non animi similique magnam suscipit quibusdam dolores. Autem neque eos doloribus. Sint quae repellat quisquam."
-  },
-  {
-    "title": "Veniam quo eveniet minima?",
-    "year": "2022",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Molestias vel obcaecati magni, nisi corporis quasi placeat delectus impedit nihil officiis, ipsa rerum molestiae minima iste necessitatibus, tempore laborum! Facilis reiciendis at deleniti, et aliquam saepe vel laboriosam ut."
-  },
-  {
-    "title": "Sunt accusamus repellendus consequatur.",
-    "year": "2021",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "description": "Mollitia reiciendis autem voluptatum numquam laborum non ex expedita, velit quo perferendis adipisci deserunt, consequatur quae quas cumque alias enim optio tempore placeat! Ipsum sequi perspiciatis voluptates qui facere rerum!"
+    "image": "images/dive_into_lol_ss.jpg",
+    "url": "https://eatangit.github.io/Dive-into-LoL/",
+    "description": "Analyzed 2022 professional League of Legends match data from Oracle's Elixir to ask whether a player's stats at 10 minutes predict a win. Covered data cleaning, EDA, missingness analysis, and hypothesis testing; a tuned Random Forest reached 60.99% test accuracy versus a 58.82% logistic regression baseline. DSC 80 project with Sreekar Vemula."
   }
 ]

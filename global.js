@@ -129,9 +129,13 @@ export function renderProjects(projects, containerElement, headingLevel = 'h2') 
     for (let project of projects) {
       const article = document.createElement('article');
 
+      // Link the title and image to the project when it has a url
+      const open = project.url ? `<a href="${project.url}" target="_blank" rel="noopener">` : '';
+      const close = project.url ? '</a>' : '';
+
       article.innerHTML = `
-        <${headingLevel}>${project.title}</${headingLevel}>
-        <img src="${new URL(project.image, import.meta.url).href}" alt="${project.title}">
+        <${headingLevel}>${open}${project.title}${close}</${headingLevel}>
+        ${open}<img src="${new URL(project.image, import.meta.url).href}" alt="${project.title}">${close}
         <div>
             <p>${project.description}</p>
             <p class = "project-year">c. ${project.year}</p>
