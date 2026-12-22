@@ -3,7 +3,7 @@
     "title": "Income and Mobility During Hurricanes",
     "year": "2026",
     "image": "images/hurricane_mobility_ss.jpg",
-    "url": "https://github.com/tobyzhan/hurricane-income-mobility",
+    "url": "https://github.com/tobyzhan/hurricane-income-mobility/blob/main/paper/main.pdf",
     "description": "A research study, written up as a paper, on whether higher-income counties respond more when a hurricane hits. Combined Meta daily mobility data with FEMA disaster declarations, National Weather Service warnings and Census income data for 424 county-events across seven U.S. hurricanes (2020–2021). Within the same storm and state, higher-income counties cut movement 3.0 percentage points more on landfall day, and the result held up across robustness checks. DSC 190 project with Toby Zhang."
   },
   {
@@ -38,8 +38,8 @@
     "title": "NBA Win Prediction",
     "year": "2026",
     "image": "images/nba_win_prediction_ss.jpg",
-    "url": "https://github.com/eatangit/nba-win-prediction",
-    "description": "Built win-prediction models from historical NBA player box scores, filtering out garbage-time minutes, comparing logistic regression baselines against XGBoost, and using SHAP analysis, ablation studies, and case studies to identify which stats actually drive wins. DSC 148 final project with Shaun Israni."
+    "url": "https://github.com/eatangit/nba-win-prediction/blob/main/DSC148_Project_Report_cropped.pdf",
+    "description": "Built win-prediction models from historical NBA player box scores, filtering out garbage-time minutes, comparing logistic regression baselines against XGBoost, and using SHAP analysis, ablation studies, and case studies to identify which stats actually drive wins. DSC 148 final project."
   },
   {
     "title": "CA Trout Fishing Optimizer",
