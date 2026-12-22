@@ -37,7 +37,7 @@
   {
     "title": "NBA Win Prediction",
     "year": "2026",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
+    "image": "images/nba_win_prediction_ss.jpg",
     "url": "https://github.com/eatangit/nba-win-prediction",
     "description": "Built win-prediction models from historical NBA player box scores, filtering out garbage-time minutes, comparing logistic regression baselines against XGBoost, and using SHAP analysis, ablation studies, and case studies to identify which stats actually drive wins. DSC 148 final project with Shaun Israni."
   },
